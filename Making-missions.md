@@ -1,13 +1,11 @@
-# General guide for making missions for AFI
-
-## Mission naming scheme
+# Mission naming scheme
 TBD
 
-## Required information
+# Required information
 TBD
 
-## Slots
+# Slots
 TBD
 
-## Folder structure
+# Folder structure
 TBD
